@@ -1,0 +1,10 @@
+# Normaliza finales de línea para que el instalador funcione en cualquier SO.
+* text=auto
+
+# Bash falla con CRLF ("$'\r': command not found"): forzar LF siempre.
+*.sh text eol=lf
+
+# Windows PowerShell 5.1 se lleva mejor con CRLF.
+*.ps1 text eol=crlf
+
+*.md text eol=lf
