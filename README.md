@@ -65,10 +65,10 @@ También podés pasar la opción directamente, sin menú:
 
 ```bash
 # Instalación global (recomendada)
-npx skills add git@github.com:<Rodriggo7>/backend-clean-arch-auditor.git -g
+npx skills add git@github.com:Rodriggo7/backend-clean-arch-auditor.git -g
 
 # O por HTTPS si estás autenticado con Git / GitHub CLI
-npx skills add https://github.com/<Rodriggo7>/backend-clean-arch-auditor.git -g
+npx skills add https://github.com/Rodriggo7/backend-clean-arch-auditor.git -g
 ```
 
 ### Cómo actualizar la skill
