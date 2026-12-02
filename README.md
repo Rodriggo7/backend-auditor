@@ -28,15 +28,15 @@ No requiere Node.js. Solo necesitás Git.
 
 **En Windows (PowerShell):**
 ```powershell
-git clone https://github.com/Rodriggo7/backend-clean-arch-auditor.git
-cd backend-clean-arch-auditor
+git clone https://github.com/Rodriggo7/backend-auditor.git
+cd backend-auditor
 .\install.ps1
 ```
 
 **En Git Bash / Linux / macOS:**
 ```bash
-git clone https://github.com/Rodriggo7/backend-clean-arch-auditor.git
-cd backend-clean-arch-auditor
+git clone https://github.com/Rodriggo7/backend-auditor.git
+cd backend-auditor
 chmod +x install.sh
 ./install.sh
 ```
@@ -65,10 +65,10 @@ También podés pasar la opción directamente, sin menú:
 
 ```bash
 # Instalación global (recomendada)
-npx skills add git@github.com:Rodriggo7/backend-clean-arch-auditor.git -g
+npx skills add git@github.com:Rodriggo7/backend-auditor.git -g
 
 # O por HTTPS si estás autenticado con Git / GitHub CLI
-npx skills add https://github.com/Rodriggo7/backend-clean-arch-auditor.git -g
+npx skills add https://github.com/Rodriggo7/backend-auditor.git -g
 ```
 
 ### Cómo actualizar la skill
@@ -116,7 +116,7 @@ La skill **auto-detecta** la versión de `.NET` (`net8.0`, `net10.0`, etc.) y la
 ## Estructura del repositorio
 
 ```text
-backend-clean-arch-auditor/
+backend-auditor/
 ├── README.md
 ├── .gitattributes                        # Fuerza LF en install.sh (evita errores de CRLF en bash)
 ├── .gitignore
