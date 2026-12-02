@@ -28,14 +28,14 @@ No requiere Node.js. Solo necesitás Git.
 
 **En Windows (PowerShell):**
 ```powershell
-git clone https://github.com/<TU-USUARIO>/backend-clean-arch-auditor.git
+git clone https://github.com/Rodriggo7/backend-clean-arch-auditor.git
 cd backend-clean-arch-auditor
 .\install.ps1
 ```
 
 **En Git Bash / Linux / macOS:**
 ```bash
-git clone https://github.com/<TU-USUARIO>/backend-clean-arch-auditor.git
+git clone https://github.com/Rodriggo7/backend-clean-arch-auditor.git
 cd backend-clean-arch-auditor
 chmod +x install.sh
 ./install.sh
